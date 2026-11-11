@@ -10,6 +10,7 @@ import { getCompareAtPrice } from '@/lib/fakeMarketing'
 import StarRating from '@/components/StarRating'
 import CountdownTimer from '@/components/CountdownTimer'
 import ProductReviews from '@/components/ProductReviews'
+import { unitPrice } from "@/lib/pricing"
 
 export default function ProductDetail({ product }: { product: Product }) {
   const { addItem } = useCart()
@@ -19,7 +20,7 @@ export default function ProductDetail({ product }: { product: Product }) {
   const [variantIndex, setVariantIndex] = useState(0)
 
   const variant = product.variants?.[variantIndex]
-  const price = variant?.price ?? product.price
+  const price = variant?.price ?? unitPrice(product, qty)
   const cartProduct = variant
     ? { ...product, id: `${product.id}::${variant.label}`, name: `${product.name} (${variant.label})`, price: variant.price }
     : product
@@ -94,8 +95,36 @@ export default function ProductDetail({ product }: { product: Product }) {
 
           {product.inStock ? (
             <>
+              {product.tiers && (
+                <div className="mb-6">
+                  <span className="block text-sm font-medium text-gray-600 mb-2">Количество:</span>
+                  <div className="grid grid-cols-3 gap-2">
+                    {product.tiers.map((t, i) => {
+                      const n = i + 1
+                      const off = Math.round((1 - t / product.tiers![0]) * 100)
+                      const active = Math.min(qty, product.tiers!.length) === n
+                      return (
+                        <button
+                          key={n}
+                          type="button"
+                          onClick={() => setQty(n)}
+                          className={`relative border-2 rounded-xl px-2 pt-4 pb-3 text-center transition-all ${
+                            active ? "border-brand bg-brand-50" : "border-border hover:border-gray-300"
+                          }`}
+                        >
+                          {off > 0 && (
+                            <span className="absolute -top-2.5 right-2 bg-brand text-white text-xs font-bold px-2 py-0.5 rounded-full">-{off}%</span>
+                          )}
+                          <span className={`block text-sm font-bold ${active ? "text-brand" : "text-dark"}`}>{n}x</span>
+                          <span className="block text-sm font-semibold text-dark">{t.toFixed(2)} € /бр.</span>
+                        </button>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
               {/* Quantity */}
-              <div className="flex items-center gap-3 mb-6">
+              <div className={`${product.tiers ? "hidden" : "flex"} items-center gap-3 mb-6`}>
                 <span className="text-sm font-medium text-gray-600">Количество:</span>
                 <div className="flex items-center border border-border rounded-xl overflow-hidden">
                   <button

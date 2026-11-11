@@ -4,6 +4,7 @@ import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { useCart } from '@/context/CartContext'
+import { unitPrice } from '@/lib/pricing'
 
 interface CartDrawerProps {
   open: boolean
@@ -90,7 +91,7 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
                     </p>
                   </Link>
                   <p className="text-sm font-black text-dark mt-1">
-                    {(item.product.price * item.quantity).toFixed(2)} €
+                    {(unitPrice(item.product, item.quantity) * item.quantity).toFixed(2)} €
                   </p>
 
                   {/* Quantity + Remove */}

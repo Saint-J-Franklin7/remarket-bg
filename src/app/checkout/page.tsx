@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { useCart } from '@/context/CartContext'
+import { unitPrice } from '@/lib/pricing'
 import { CourierOffice } from '@/lib/types'
 
 function useDebounce<T>(value: T, delay: number): T {
@@ -133,7 +134,7 @@ export default function CheckoutPage() {
             productId: i.productId,
             name: i.product.name,
             quantity: i.quantity,
-            price: i.product.price,
+            price: unitPrice(i.product, i.quantity),
           })),
           subtotal: total,
           total,
@@ -394,7 +395,7 @@ export default function CheckoutPage() {
                     <span className="text-gray-400 text-xs">× {item.quantity}</span>
                   </span>
                   <span className="font-semibold shrink-0">
-                    {(item.product.price * item.quantity).toFixed(2)} €
+                    {(unitPrice(item.product, item.quantity) * item.quantity).toFixed(2)} €
                   </span>
                 </div>
               ))}

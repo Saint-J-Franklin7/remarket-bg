@@ -2,6 +2,8 @@
 
 import { createContext, useContext, useEffect, useState, ReactNode } from 'react'
 import { Product, CartItem } from '@/lib/types'
+import { products } from '@/lib/products'
+import { unitPrice } from '@/lib/pricing'
 
 interface CartContextType {
   items: CartItem[]
@@ -23,7 +25,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     try {
       const stored = localStorage.getItem(CART_KEY)
-      if (stored) setItems(JSON.parse(stored))
+      if (stored) setItems(refreshItems(JSON.parse(stored)))
     } catch {}
   }, [])
 
@@ -57,7 +59,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     localStorage.removeItem(CART_KEY)
   }
 
-  const total = items.reduce((sum, item) => sum + item.product.price * item.quantity, 0)
+  const total = items.reduce((sum, item) => sum + unitPrice(item.product, item.quantity) * item.quantity, 0)
   const count = items.reduce((sum, item) => sum + item.quantity, 0)
 
   return (
@@ -71,4 +73,17 @@ export function useCart() {
   const ctx = useContext(CartContext)
   if (!ctx) throw new Error('useCart must be inside CartProvider')
   return ctx
+}
+
+// Re-sync stored cart items with the current catalog (prices, tiers, removed products).
+function refreshItems(stored: CartItem[]): CartItem[] {
+  return stored.flatMap(item => {
+    const [baseId, label] = item.productId.split('::')
+    const base = products.find(p => p.id === baseId)
+    if (!base) return []
+    if (!label) return [{ ...item, product: base }]
+    const v = base.variants?.find(x => x.label === label)
+    if (!v) return []
+    return [{ ...item, product: { ...base, id: item.productId, name: `${base.name} (${v.label})`, price: v.price, tiers: undefined } }]
+  })
 }

@@ -11,6 +11,7 @@ export interface Product {
   badge?: string
   featured?: boolean
   variants?: { label: string; price: number }[]
+  tiers?: number[] // unit price for 1x, 2x, 3x+
 }
 
 export interface CartItem {
