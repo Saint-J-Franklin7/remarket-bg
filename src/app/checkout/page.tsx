@@ -143,6 +143,16 @@ export default function CheckoutPage() {
       if (!res.ok) throw new Error('Order failed')
       const order = await res.json()
 
+      // Meta Pixel Purchase: sent once per confirmed order (eventID = order id for dedup)
+      const fbq = (window as unknown as { fbq?: (...args: unknown[]) => void }).fbq
+      fbq?.('track', 'Purchase', {
+        value: Number(order.total),
+        currency: 'EUR',
+        content_ids: order.items.map((i: { productId: string }) => i.productId),
+        content_type: 'product',
+        num_items: order.items.reduce((n: number, i: { quantity: number }) => n + i.quantity, 0),
+      }, { eventID: `order_${order.id}` })
+
       localStorage.setItem(`order-${order.id}`, JSON.stringify(order))
       clearCart()
       router.push(`/order/${order.id}`)
