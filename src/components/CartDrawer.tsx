@@ -76,7 +76,7 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
                 <Link href={`/products/${item.productId}`} onClick={onClose} className="shrink-0 w-18 h-18">
                   <div className="relative w-[72px] h-[72px] rounded-xl overflow-hidden bg-surface border border-border">
                     {item.product.images[0] ? (
-                      <Image src={item.product.images[0]} alt={item.product.name} fill className="object-contain p-1" sizes="72px" />
+                      <Image src={item.product.images[0]} alt={item.product.name} fill className="object-cover" sizes="72px" />
                     ) : (
                       <div className="w-full h-full bg-surface" />
                     )}
