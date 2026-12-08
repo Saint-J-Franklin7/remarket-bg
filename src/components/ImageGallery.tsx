@@ -53,7 +53,7 @@ export default function ImageGallery({ images, productName }: ImageGalleryProps)
             src={images[current]}
             alt={`${productName} — снимка ${current + 1}`}
             fill
-            className="object-contain p-2"
+            className="object-cover"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority={current === 0}
           />
@@ -106,7 +106,7 @@ export default function ImageGallery({ images, productName }: ImageGalleryProps)
                   src={src}
                   alt={`Thumbnail ${i + 1}`}
                   fill
-                  className="object-contain p-0.5"
+                  className="object-cover"
                   sizes="64px"
                 />
               </button>
@@ -178,7 +178,7 @@ export default function ImageGallery({ images, productName }: ImageGalleryProps)
                     i === current ? 'border-brand' : 'border-white/20 hover:border-white/50'
                   }`}
                 >
-                  <Image src={src} alt="" fill className="object-contain p-0.5" sizes="48px" />
+                  <Image src={src} alt="" fill className="object-cover" sizes="48px" />
                 </button>
               ))}
             </div>
