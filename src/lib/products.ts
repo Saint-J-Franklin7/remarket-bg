@@ -9,7 +9,7 @@ export const products: Product[] = [
     description: 'Ефективно почистване само с вода, без препарати. Премахва прах, мазнини и замърсявания, без да оставя следи, мъх или петна. Подходяща за стъкла, огледала, душ кабини, инокс, екрани и мебели. XXL размер 30×40 см.',
     price: 14.99,
     tiers: [14.99, 14.49, 13.99],
-    images: ['/images/products/prod-01/1.png','/images/products/prod-01/2.jpg','/images/products/prod-01/3.jpg','/images/products/prod-01/4.jpg','/images/products/prod-01/5.jpg','/images/products/prod-01/6.jpg'],
+    images: ['/images/products/prod-01/sq/1.webp','/images/products/prod-01/sq/2.webp','/images/products/prod-01/sq/3.webp','/images/products/prod-01/sq/4.webp','/images/products/prod-01/sq/5.webp','/images/products/prod-01/sq/6.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'компл.', badge: 'Бестселър',
   },
   {
@@ -18,7 +18,7 @@ export const products: Product[] = [
     description: 'Немско качество — защита от варовик, замърсявания, остатъци и неприятни миризми за пералната машина. Формула 4 в 1, особено подходяща за твърда вода. 1 таблетка на всяко пране.',
     price: 14.90,
     variants: [{ label: '16 броя', price: 14.90 }, { label: '47 броя', price: 24.90 }],
-    images: ['/images/products/prod-02/1.jpg','/images/products/prod-02/2.jpg','/images/products/prod-02/3.jpg','/images/products/prod-02/4.jpg','/images/products/prod-02/5.jpg','/images/products/prod-02/6.jpg','/images/products/prod-02/7.jpg','/images/products/prod-02/8.jpg','/images/products/prod-02/9.jpg','/images/products/prod-02/10.jpg','/images/products/prod-02/11.jpg'],
+    images: ['/images/products/prod-02/sq/1.webp','/images/products/prod-02/sq/2.webp','/images/products/prod-02/sq/3.webp','/images/products/prod-02/sq/4.webp','/images/products/prod-02/sq/5.webp','/images/products/prod-02/sq/6.webp','/images/products/prod-02/sq/7.webp','/images/products/prod-02/sq/8.webp','/images/products/prod-02/sq/9.webp','/images/products/prod-02/sq/10.webp','/images/products/prod-02/sq/11.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -27,7 +27,7 @@ export const products: Product[] = [
     description: 'Иновативно решение за по-лесно и по-хигиенично почистване на тоалетна. Осигурява по-добър контрол и достъп до трудни зони, като намалява директния контакт с мрасотия. Лесен монтаж, подходящ за всякакви бани.',
     price: 24.99,
     tiers: [24.99, 22.99, 19.99],
-    images: ['/images/products/prod-03/1.png','/images/products/prod-03/2.jpg','/images/products/prod-03/3.jpg','/images/products/prod-03/4.jpg','/images/products/prod-03/5.jpg','/images/products/prod-03/6.jpg','/images/products/prod-03/7.jpg','/images/products/prod-03/8.jpg'],
+    images: ['/images/products/prod-03/sq/1.webp','/images/products/prod-03/sq/2.webp','/images/products/prod-03/sq/3.webp','/images/products/prod-03/sq/4.webp','/images/products/prod-03/sq/5.webp','/images/products/prod-03/sq/6.webp','/images/products/prod-03/sq/7.webp','/images/products/prod-03/sq/8.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -36,7 +36,7 @@ export const products: Product[] = [
     description: 'Бързо решение за обновяване и защита на кухненски и мебелни повърхности без ремонт. Лесен монтаж без инструменти, прецизно рязане по линии. Защита от мазнини, влага и замърсявания. Дизайн ял мрамор. 5 м × 40 см.',
     price: 13.90,
     tiers: [13.90, 11.90, 9.90],
-    images: ['/images/products/prod-04/1.png','/images/products/prod-04/2.jpg','/images/products/prod-04/3.jpg','/images/products/prod-04/4.jpg','/images/products/prod-04/5.jpg','/images/products/prod-04/6.jpg','/images/products/prod-04/7.jpg','/images/products/prod-04/8.jpg','/images/products/prod-04/9.jpg'],
+    images: ['/images/products/prod-04/sq/1.webp','/images/products/prod-04/sq/2.webp','/images/products/prod-04/sq/3.webp','/images/products/prod-04/sq/4.webp','/images/products/prod-04/sq/5.webp','/images/products/prod-04/sq/6.webp','/images/products/prod-04/sq/7.webp','/images/products/prod-04/sq/8.webp','/images/products/prod-04/sq/9.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -45,7 +45,7 @@ export const products: Product[] = [
     description: 'Самозалепващо алуминиево фолио за кухня и мебели. Защита от мазнини, влога и топлина. Лесен монтаж без инструменти, не задържа мрасотия, лесно почистване. Подходящо за шкафове, плотове и стени. 5 м × 40 см.',
     price: 12.90,
     tiers: [12.90, 11.90, 9.90],
-    images: ['/images/products/prod-05/1.png','/images/products/prod-05/2.jpg','/images/products/prod-05/3.jpg','/images/products/prod-05/4.jpg','/images/products/prod-05/5.jpg','/images/products/prod-05/6.jpg'],
+    images: ['/images/products/prod-05/sq/1.webp','/images/products/prod-05/sq/2.webp','/images/products/prod-05/sq/3.webp','/images/products/prod-05/sq/4.webp','/images/products/prod-05/sq/5.webp','/images/products/prod-05/sq/6.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -53,7 +53,7 @@ export const products: Product[] = [
     name: 'Четка за косми GROOMSY',
     description: 'Разресва и събира падащата козина още по времe на сресване. Нежно разресване без дърпане, подходяща за кучета и котки с всякаква козина. Функция за лесно почистване с бутон. Презарежда се (Type C).',
     price: 9.90,
-    images: ['/images/products/prod-06/1.png','/images/products/prod-06/2.jpg','/images/products/prod-06/3.jpg','/images/products/prod-06/4.jpg','/images/products/prod-06/5.jpg','/images/products/prod-06/6.jpg','/images/products/prod-06/7.jpg','/images/products/prod-06/8.jpg','/images/products/prod-06/9.jpg','/images/products/prod-06/10.jpg','/images/products/prod-06/11.jpg'],
+    images: ['/images/products/prod-06/sq/1.webp','/images/products/prod-06/sq/2.webp','/images/products/prod-06/sq/3.webp','/images/products/prod-06/sq/4.webp','/images/products/prod-06/sq/5.webp','/images/products/prod-06/sq/6.webp','/images/products/prod-06/sq/7.webp','/images/products/prod-06/sq/8.webp','/images/products/prod-06/sq/9.webp','/images/products/prod-06/sq/10.webp','/images/products/prod-06/sq/11.webp'],
     category: 'Домашни любимци', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -62,7 +62,7 @@ export const products: Product[] = [
     description: 'Бързо решение за поправка на малки дефекти по стените без нужда от майстор. Запълва пукнатини, дупки и драскотини. Бързосъхнеща формула, гладък завършек, не се рони и не се лющи. Подходящо за кухня и баня.',
     price: 14.90,
     tiers: [14.90, 12.90, 9.90],
-    images: ['/images/products/prod-07/new-thumb.png','/images/products/prod-07/1.jpg','/images/products/prod-07/2.png','/images/products/prod-07/3.jpg','/images/products/prod-07/4.jpg','/images/products/prod-07/5.jpg','/images/products/prod-07/6.jpg','/images/products/prod-07/7.jpg','/images/products/prod-07/8.png','/images/products/prod-07/9.png'],
+    images: ['/images/products/prod-07/sq/new-thumb.webp','/images/products/prod-07/sq/1.webp','/images/products/prod-07/sq/2.webp','/images/products/prod-07/sq/3.webp','/images/products/prod-07/sq/4.webp','/images/products/prod-07/sq/5.webp','/images/products/prod-07/sq/6.webp','/images/products/prod-07/sq/7.webp','/images/products/prod-07/sq/8.webp','/images/products/prod-07/sq/9.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -71,7 +71,7 @@ export const products: Product[] = [
     description: 'Намаляват вибрациите до 94.7% и премахват досадния шум при работа на перални и сушилни. Предпазват пода от надраскване. Лесен монтаж, универсален размер. Материал: гума + PVC.',
     price: 9.90,
     tiers: [9.90, 8.90, 6.90],
-    images: ['/images/products/prod-09/1.png','/images/products/prod-09/2.jpg','/images/products/prod-09/3.jpg','/images/products/prod-09/4.jpg','/images/products/prod-09/5.jpg','/images/products/prod-09/6.jpg','/images/products/prod-09/7.jpg','/images/products/prod-09/8.jpg','/images/products/prod-09/9.jpg','/images/products/prod-09/10.jpg','/images/products/prod-09/11.jpg','/images/products/prod-09/12.jpg'],
+    images: ['/images/products/prod-09/sq/1.webp','/images/products/prod-09/sq/2.webp','/images/products/prod-09/sq/3.webp','/images/products/prod-09/sq/4.webp','/images/products/prod-09/sq/5.webp','/images/products/prod-09/sq/6.webp','/images/products/prod-09/sq/7.webp','/images/products/prod-09/sq/8.webp','/images/products/prod-09/sq/9.webp','/images/products/prod-09/sq/10.webp','/images/products/prod-09/sq/11.webp','/images/products/prod-09/sq/12.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -79,7 +79,7 @@ export const products: Product[] = [
     name: 'Масажен душ с филтри SHOWERELAX',
     description: 'Няколко режима на водна струя за по-комфортно и релаксиращо изживяване при къпане. Масажиращ и дъждовен ефект. Включени 5 филтра за по-чиста вода. Лесен монтаж за минути, подходящ за всяка стандартна баня.',
     price: 14.90,
-    images: ['/images/products/prod-10/1.png','/images/products/prod-10/2.png','/images/products/prod-10/3.jpg','/images/products/prod-10/4.jpg','/images/products/prod-10/5.jpg','/images/products/prod-10/6.png'],
+    images: ['/images/products/prod-10/sq/1.webp','/images/products/prod-10/sq/2.webp','/images/products/prod-10/sq/3.webp','/images/products/prod-10/sq/4.webp','/images/products/prod-10/sq/5.webp','/images/products/prod-10/sq/6.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -88,7 +88,7 @@ export const products: Product[] = [
     description: 'Почиства и подсушава с един инструмент, без да оставя водни следи. Вграден спрей резервоар, ергономична дръжка против приплъзване. За прозорци, огледала, душ кабини и автомобилни стъкла.',
     price: 14.90,
     tiers: [14.90, 12.90, 9.90],
-    images: ['/images/products/prod-11/1.png','/images/products/prod-11/2.jpg','/images/products/prod-11/3.jpg','/images/products/prod-11/4.jpg','/images/products/prod-11/5.jpg','/images/products/prod-11/6.jpg','/images/products/prod-11/7.jpg','/images/products/prod-11/8.jpg','/images/products/prod-11/9.jpg','/images/products/prod-11/10.jpg'],
+    images: ['/images/products/prod-11/sq/1.webp','/images/products/prod-11/sq/2.webp','/images/products/prod-11/sq/3.webp','/images/products/prod-11/sq/4.webp','/images/products/prod-11/sq/5.webp','/images/products/prod-11/sq/6.webp','/images/products/prod-11/sq/7.webp','/images/products/prod-11/sq/8.webp','/images/products/prod-11/sq/9.webp','/images/products/prod-11/sq/10.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -97,7 +97,7 @@ export const products: Product[] = [
     description: 'Премахва натрупана мрасотия и бактерии от дренажната система на хладилника. Предотвратява запушвания и течове, намалява неприятните миризми. Гъвкава конструкция за труднодостъпни места, без специални инструменти.',
     price: 12.90,
     tiers: [12.90, 11.90, 9.90],
-    images: ['/images/products/prod-12/new-thumb.jpg','/images/products/prod-12/1.png','/images/products/prod-12/2.jpg','/images/products/prod-12/3.jpg','/images/products/prod-12/4.jpg','/images/products/prod-12/5.jpg','/images/products/prod-12/6.jpg','/images/products/prod-12/7.jpg','/images/products/prod-12/8.jpg','/images/products/prod-12/9.jpg','/images/products/prod-12/10.jpg','/images/products/prod-12/11.jpeg','/images/products/prod-12/12.jpg','/images/products/prod-12/13.jpg'],
+    images: ['/images/products/prod-12/sq/new-thumb.webp','/images/products/prod-12/sq/1.webp','/images/products/prod-12/sq/2.webp','/images/products/prod-12/sq/3.webp','/images/products/prod-12/sq/4.webp','/images/products/prod-12/sq/5.webp','/images/products/prod-12/sq/6.webp','/images/products/prod-12/sq/7.webp','/images/products/prod-12/sq/8.webp','/images/products/prod-12/sq/9.webp','/images/products/prod-12/sq/10.webp','/images/products/prod-12/sq/11.webp','/images/products/prod-12/sq/12.webp','/images/products/prod-12/sq/13.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -106,7 +106,7 @@ export const products: Product[] = [
     description: 'Дълбоко почистване с микрофибър (шенил), 360° измиване без риск от деформация. Скрит цип за допълнителна защита. Подходяща за спортни и текстилни обувки. Размер: 39.1×19.9 см.',
     price: 9.90,
     tiers: [9.90, 8.90, 6.90],
-    images: ['/images/products/prod-13/new-thumb.png','/images/products/prod-13/1.png','/images/products/prod-13/2.jpg','/images/products/prod-13/3.jpg','/images/products/prod-13/4.jpg','/images/products/prod-13/5.jpg','/images/products/prod-13/6.jpg','/images/products/prod-13/7.jpg','/images/products/prod-13/8.jpg','/images/products/prod-13/9.jpg','/images/products/prod-13/10.jpg','/images/products/prod-13/11.jpg','/images/products/prod-13/12.jpg','/images/products/prod-13/13.jpg','/images/products/prod-13/14.jpg','/images/products/prod-13/15.jpg'],
+    images: ['/images/products/prod-13/sq/new-thumb.webp','/images/products/prod-13/sq/1.webp','/images/products/prod-13/sq/2.webp','/images/products/prod-13/sq/3.webp','/images/products/prod-13/sq/4.webp','/images/products/prod-13/sq/5.webp','/images/products/prod-13/sq/6.webp','/images/products/prod-13/sq/7.webp','/images/products/prod-13/sq/8.webp','/images/products/prod-13/sq/9.webp','/images/products/prod-13/sq/10.webp','/images/products/prod-13/sq/11.webp','/images/products/prod-13/sq/12.webp','/images/products/prod-13/sq/13.webp','/images/products/prod-13/sq/14.webp','/images/products/prod-13/sq/15.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -114,7 +114,7 @@ export const products: Product[] = [
     name: 'Комплект за преместване на мебели с лост',
     description: 'Лесно преместване на тежки мебели до 150 кг без усилие и без надраскване на пода. Повдигащ лост + 4 подложки с колела. Без нужда от инструменти. За перални, хладилници, шкафове и пещки.',
     price: 14.90,
-    images: ['/images/products/prod-14/1.png','/images/products/prod-14/2.jpg','/images/products/prod-14/3.jpg','/images/products/prod-14/4.jpg','/images/products/prod-14/5.jpg','/images/products/prod-14/6.jpg','/images/products/prod-14/7.jpg','/images/products/prod-14/8.jpg','/images/products/prod-14/9.jpg','/images/products/prod-14/10.jpg'],
+    images: ['/images/products/prod-14/sq/1.webp','/images/products/prod-14/sq/2.webp','/images/products/prod-14/sq/3.webp','/images/products/prod-14/sq/4.webp','/images/products/prod-14/sq/5.webp','/images/products/prod-14/sq/6.webp','/images/products/prod-14/sq/7.webp','/images/products/prod-14/sq/8.webp','/images/products/prod-14/sq/9.webp','/images/products/prod-14/sq/10.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -122,7 +122,7 @@ export const products: Product[] = [
     name: 'LED лампа за четене на книга',
     description: 'Локално осветление директно върху страницата без да се нарушава комфорта на околните. Щадяща светлина за очите, регулируема яркост. Акумулаторна батерия до 35 часа работа. Лек и преносим дизайн.',
     price: 19.99,
-    images: ['/images/products/prod-16/1.png','/images/products/prod-16/2.jpg','/images/products/prod-16/3.jpg','/images/products/prod-16/4.jpg','/images/products/prod-16/5.png'],
+    images: ['/images/products/prod-16/sq/1.webp','/images/products/prod-16/sq/2.webp','/images/products/prod-16/sq/3.webp','/images/products/prod-16/sq/4.webp','/images/products/prod-16/sq/5.webp'],
     category: 'Осветление', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -130,7 +130,7 @@ export const products: Product[] = [
     name: 'Водоустойчиво хидроизолиращо лепило (300 г)',
     description: 'Запечатва течове, пукнатини и проблемни зони. Устойчиво на дъжд, слънце, студ и влога. Силна адхезия към бетон, метал, дърво и плочки. Лесно нанасяне без специални инструменти. Налично и в 500 г (19.90 €).',
     price: 14.90,
-    images: ['/images/products/prod-17/1.png','/images/products/prod-17/2.jpg','/images/products/prod-17/3.jpg','/images/products/prod-17/4.jpg','/images/products/prod-17/5.jpg','/images/products/prod-17/6.jpg','/images/products/prod-17/7.jpg'],
+    images: ['/images/products/prod-17/sq/1.webp','/images/products/prod-17/sq/2.webp','/images/products/prod-17/sq/3.webp','/images/products/prod-17/sq/4.webp','/images/products/prod-17/sq/5.webp','/images/products/prod-17/sq/6.webp','/images/products/prod-17/sq/7.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -138,7 +138,7 @@ export const products: Product[] = [
     name: 'Телескопична стойка с колела за мебели',
     description: 'Лесно преместване на тежки мебели и електроуреди до 200 кг без усилие. 12 здрави колела, вградени спирачки за стабилност, телескопичен дизайн. Защитава подовите настилки. За перални, хладилници и шкафове.',
     price: 19.90,
-    images: ['/images/products/prod-20/1.png','/images/products/prod-20/2.png','/images/products/prod-20/3.png','/images/products/prod-20/4.png','/images/products/prod-20/5.png','/images/products/prod-20/6.png','/images/products/prod-20/7.jpg','/images/products/prod-20/8.jpg','/images/products/prod-20/9.png'],
+    images: ['/images/products/prod-20/sq/1.webp','/images/products/prod-20/sq/2.webp','/images/products/prod-20/sq/3.webp','/images/products/prod-20/sq/4.webp','/images/products/prod-20/sq/5.webp','/images/products/prod-20/sq/6.webp','/images/products/prod-20/sq/7.webp','/images/products/prod-20/sq/8.webp','/images/products/prod-20/sq/9.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -146,7 +146,7 @@ export const products: Product[] = [
     name: 'Безжична мини прахосмукачка VClean 2 в 1',
     description: 'Мощност 9000Pa. Функции: прахосмукачка, издухване и почистване на труднодостъпни места. Акумулаторна батерия 2000mAh, USB зареждане. Комплект 12 части. Тегло 600 г. За дома, автомобила и офиса.',
     price: 19.99,
-    images: ['/images/products/prod-22/1.png','/images/products/prod-22/2.png','/images/products/prod-22/3.png','/images/products/prod-22/4.png','/images/products/prod-22/5.png','/images/products/prod-22/6.png','/images/products/prod-22/7.png','/images/products/prod-22/8.png','/images/products/prod-22/9.png','/images/products/prod-22/10.png','/images/products/prod-22/11.png'],
+    images: ['/images/products/prod-22/sq/1.webp','/images/products/prod-22/sq/2.webp','/images/products/prod-22/sq/3.webp','/images/products/prod-22/sq/4.webp','/images/products/prod-22/sq/5.webp','/images/products/prod-22/sq/6.webp','/images/products/prod-22/sq/7.webp','/images/products/prod-22/sq/8.webp','/images/products/prod-22/sq/9.webp','/images/products/prod-22/sq/10.webp','/images/products/prod-22/sq/11.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -154,7 +154,7 @@ export const products: Product[] = [
     name: 'Преносима бутилка за вода от неръждаема стомана за домашни любимци',
     description: 'Практично решение за осигуряване на вода за кучета по време на разходки, пътувания и активности на открито. Сферична форма с вградена купичка за пиене. Изработена от неръждаема стомана 304. Система против разливане, вградена кука за закачане. Подходяща за разходки, планина, пътувания и къмпинг.',
     price: 19.90,
-    images: ['/images/products/prod-23b/new-promo.jpg','/images/products/prod-23b/0.png','/images/products/prod-23b/1.jpg','/images/products/prod-23b/2.jpg','/images/products/prod-23b/3.jpg','/images/products/prod-23b/4.jpg','/images/products/prod-23b/5.jpg','/images/products/prod-23b/6.jpg','/images/products/prod-23b/7.jpg','/images/products/prod-23b/8.jpg','/images/products/prod-23b/9.jpg'],
+    images: ['/images/products/prod-23b/sq/new-promo.webp','/images/products/prod-23b/sq/0.webp','/images/products/prod-23b/sq/1.webp','/images/products/prod-23b/sq/2.webp','/images/products/prod-23b/sq/3.webp','/images/products/prod-23b/sq/4.webp','/images/products/prod-23b/sq/5.webp','/images/products/prod-23b/sq/6.webp','/images/products/prod-23b/sq/7.webp','/images/products/prod-23b/sq/8.webp','/images/products/prod-23b/sq/9.webp'],
     category: 'Домашни любимци', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -162,7 +162,7 @@ export const products: Product[] = [
     name: 'Автоматичен сгъваем простор за дрехи (5.1 м)',
     description: 'Метално въже с дължина 5.1 м. Автоматичен прибиращ механизъм — разпъва се при нужда и се прибира след употреба. Здрав и устойчив корпус, лесен монтаж на стена. За апартаменти, бани и тераси.',
     price: 24.90,
-    images: ['/images/products/prod-24/1.png','/images/products/prod-24/2.png','/images/products/prod-24/3.jpg','/images/products/prod-24/4.png','/images/products/prod-24/5.jpg','/images/products/prod-24/6.jpg','/images/products/prod-24/7.jpg','/images/products/prod-24/8.jpg','/images/products/prod-24/9.jpg','/images/products/prod-24/10.jpg','/images/products/prod-24/11.jpg','/images/products/prod-24/12.jpg','/images/products/prod-24/13.jpg','/images/products/prod-24/14.png'],
+    images: ['/images/products/prod-24/sq/1.webp','/images/products/prod-24/sq/2.webp','/images/products/prod-24/sq/3.webp','/images/products/prod-24/sq/4.webp','/images/products/prod-24/sq/5.webp','/images/products/prod-24/sq/6.webp','/images/products/prod-24/sq/7.webp','/images/products/prod-24/sq/8.webp','/images/products/prod-24/sq/9.webp','/images/products/prod-24/sq/10.webp','/images/products/prod-24/sq/11.webp','/images/products/prod-24/sq/12.webp','/images/products/prod-24/sq/13.webp','/images/products/prod-24/sq/14.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -170,7 +170,7 @@ export const products: Product[] = [
     name: 'Регулируем рафт с закачалка за баня',
     description: 'Комбинира закачалка за кърпи и подвижен рафт за аксесоари. Здрав стоманен корпус, лесен монтаж с включени крепежи. Спестява място в банята. Размер: 57.4×20.5×16.5 см. Цвят: черен.',
     price: 19.99,
-    images: ['/images/products/prod-25/1.png','/images/products/prod-25/2.jpg','/images/products/prod-25/3.jpg','/images/products/prod-25/4.jpg','/images/products/prod-25/5.jpg','/images/products/prod-25/6.jpg','/images/products/prod-25/7.jpg','/images/products/prod-25/8.jpg','/images/products/prod-25/9.jpg','/images/products/prod-25/10.jpg'],
+    images: ['/images/products/prod-25/sq/1.webp','/images/products/prod-25/sq/2.webp','/images/products/prod-25/sq/3.webp','/images/products/prod-25/sq/4.webp','/images/products/prod-25/sq/5.webp','/images/products/prod-25/sq/6.webp','/images/products/prod-25/sq/7.webp','/images/products/prod-25/sq/8.webp','/images/products/prod-25/sq/9.webp','/images/products/prod-25/sq/10.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -178,7 +178,7 @@ export const products: Product[] = [
     name: 'Помощна дръжка с вакуумни вендузи',
     description: 'Допълнителна стабилност и безопасност в банята без пробиване или монтаж. Закрепва с вакуумни вендузи за секунди. Лесно преместване и повторна употреба. За плочки, стъкло и твърда пластмаса.',
     price: 12.90,
-    images: ['/images/products/prod-26/1.png','/images/products/prod-26/2.jpg','/images/products/prod-26/3.jpg','/images/products/prod-26/4.jpg','/images/products/prod-26/5.jpg','/images/products/prod-26/6.jpg','/images/products/prod-26/7.jpg','/images/products/prod-26/8.jpg','/images/products/prod-26/9.jpg','/images/products/prod-26/10.jpg','/images/products/prod-26/11.jpg'],
+    images: ['/images/products/prod-26/sq/1.webp','/images/products/prod-26/sq/2.webp','/images/products/prod-26/sq/3.webp','/images/products/prod-26/sq/4.webp','/images/products/prod-26/sq/5.webp','/images/products/prod-26/sq/6.webp','/images/products/prod-26/sq/7.webp','/images/products/prod-26/sq/8.webp','/images/products/prod-26/sq/9.webp','/images/products/prod-26/sq/10.webp','/images/products/prod-26/sq/11.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -187,7 +187,7 @@ export const products: Product[] = [
     description: '8 цвята светлина, 10 режима на работа. Дистанционно управление до 7 м, USB презареждане, водоустойчивост IP65. Функция памет на последния режим. За автомобили, мотори, велосипеди и дронове.',
     price: 23.99,
     tiers: [23.99, 19.99],
-    images: ['/images/products/prod-27/new-thumb.jpg','/images/products/prod-27/1.png','/images/products/prod-27/2.jpg','/images/products/prod-27/3.jpg','/images/products/prod-27/4.jpg','/images/products/prod-27/5.jpg','/images/products/prod-27/6.jpg','/images/products/prod-27/7.jpg','/images/products/prod-27/8.jpg','/images/products/prod-27/9.jpg','/images/products/prod-27/10.jpg','/images/products/prod-27/11.jpg','/images/products/prod-27/12.jpg','/images/products/prod-27/13.jpg'],
+    images: ['/images/products/prod-27/sq/new-thumb.webp','/images/products/prod-27/sq/1.webp','/images/products/prod-27/sq/2.webp','/images/products/prod-27/sq/3.webp','/images/products/prod-27/sq/4.webp','/images/products/prod-27/sq/5.webp','/images/products/prod-27/sq/6.webp','/images/products/prod-27/sq/7.webp','/images/products/prod-27/sq/8.webp','/images/products/prod-27/sq/9.webp','/images/products/prod-27/sq/10.webp','/images/products/prod-27/sq/11.webp','/images/products/prod-27/sq/12.webp','/images/products/prod-27/sq/13.webp'],
     category: 'Автомобили', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -196,7 +196,7 @@ export const products: Product[] = [
     description: 'Слънчево и USB-C зареждане, до 10 часа работа. 3 режима на светлина (силен, среден, слаб). Вградена кука за окачване, лека и компактна. За къмпинг, риболов, туризъм, градина и аварийни ситуации.',
     price: 9.90,
     variants: [{ label: '1 брой', price: 9.90 }, { label: '4 броя', price: 24.90 }],
-    images: ['/images/products/prod-28/1.png','/images/products/prod-28/2.jpg','/images/products/prod-28/3.jpg','/images/products/prod-28/4.jpg','/images/products/prod-28/5.jpg','/images/products/prod-28/6.jpg','/images/products/prod-28/7.jpg','/images/products/prod-28/8.jpg','/images/products/prod-28/9.jpg','/images/products/prod-28/10.jpg'],
+    images: ['/images/products/prod-28/sq/1.webp','/images/products/prod-28/sq/2.webp','/images/products/prod-28/sq/3.webp','/images/products/prod-28/sq/4.webp','/images/products/prod-28/sq/5.webp','/images/products/prod-28/sq/6.webp','/images/products/prod-28/sq/7.webp','/images/products/prod-28/sq/8.webp','/images/products/prod-28/sq/9.webp','/images/products/prod-28/sq/10.webp'],
     category: 'Осветление', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -205,7 +205,7 @@ export const products: Product[] = [
     description: '360° въртящ се накрайник против пръски. Икономия на вода без загуба на налягане. Бърз монтаж без инструменти. Подходящ за кухня и баня. Лесно поставяне и сваляне. Цвят: сребрист / черен.',
     price: 14.90,
     tiers: [14.90, 12.90, 9.90],
-    images: ['/images/products/prod-30/1.png','/images/products/prod-30/2.jpg','/images/products/prod-30/3.jpg','/images/products/prod-30/4.jpg','/images/products/prod-30/5.jpg','/images/products/prod-30/6.jpg','/images/products/prod-30/7.jpg','/images/products/prod-30/8.jpg','/images/products/prod-30/9.jpg'],
+    images: ['/images/products/prod-30/sq/1.webp','/images/products/prod-30/sq/2.webp','/images/products/prod-30/sq/3.webp','/images/products/prod-30/sq/4.webp','/images/products/prod-30/sq/5.webp','/images/products/prod-30/sq/6.webp','/images/products/prod-30/sq/7.webp','/images/products/prod-30/sq/8.webp','/images/products/prod-30/sq/9.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -213,7 +213,7 @@ export const products: Product[] = [
     name: 'Дигитален нивелир с LCD дисплей',
     description: 'Точност до 0.01°, измерване на 360°. Магнитна основа за стабилно закрепване. Моментални измервания в реално времe. Устойчив на удари и влога. За монтаж на мебели, гипсокартон, строителни конструкции.',
     price: 24.90,
-    images: ['/images/products/prod-31/new-thumb.png','/images/products/prod-31/1.png','/images/products/prod-31/2.jpg','/images/products/prod-31/3.jpg','/images/products/prod-31/4.jpg','/images/products/prod-31/5.jpg','/images/products/prod-31/6.jpg','/images/products/prod-31/7.jpg','/images/products/prod-31/8.jpg','/images/products/prod-31/9.jpg','/images/products/prod-31/10.jpg'],
+    images: ['/images/products/prod-31/sq/new-thumb.webp','/images/products/prod-31/sq/1.webp','/images/products/prod-31/sq/2.webp','/images/products/prod-31/sq/3.webp','/images/products/prod-31/sq/4.webp','/images/products/prod-31/sq/5.webp','/images/products/prod-31/sq/6.webp','/images/products/prod-31/sq/7.webp','/images/products/prod-31/sq/8.webp','/images/products/prod-31/sq/9.webp','/images/products/prod-31/sq/10.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -221,7 +221,7 @@ export const products: Product[] = [
     name: 'Спрей четка за коса 2 в 1',
     description: 'Разресва и овлажнява едновременно. Вграден пулверизатор за фина мъгла, намалява скъбването и накъсването. Ергономична дръжка, вграден резервоар за вода или балсам. По-гладка и освежена коса за секунди.',
     price: 14.90,
-    images: ['/images/products/prod-32/1.png','/images/products/prod-32/2.jpg','/images/products/prod-32/3.jpg','/images/products/prod-32/4.jpg','/images/products/prod-32/5.jpg','/images/products/prod-32/6.jpg','/images/products/prod-32/7.jpg','/images/products/prod-32/8.jpg','/images/products/prod-32/9.jpg','/images/products/prod-32/10.jpg','/images/products/prod-32/11.jpg','/images/products/prod-32/12.jpg','/images/products/prod-32/13.png'],
+    images: ['/images/products/prod-32/sq/1.webp','/images/products/prod-32/sq/2.webp','/images/products/prod-32/sq/3.webp','/images/products/prod-32/sq/4.webp','/images/products/prod-32/sq/5.webp','/images/products/prod-32/sq/6.webp','/images/products/prod-32/sq/7.webp','/images/products/prod-32/sq/8.webp','/images/products/prod-32/sq/9.webp','/images/products/prod-32/sq/10.webp','/images/products/prod-32/sq/11.webp','/images/products/prod-32/sq/12.webp','/images/products/prod-32/sq/13.webp'],
     category: 'Красота', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -229,7 +229,7 @@ export const products: Product[] = [
     name: 'Четки за винтоверт (3 бр.)',
     description: 'Захващат упорита мрасотия за минути. Съвместими с винтоверт и бормашина. 3 различни размера, достигат труднодостъпни места. Не драскат повърхностите при правилна употреба. За бани, джанти, фуги и мебели.',
     price: 9.90,
-    images: ['/images/products/prod-33/1.png','/images/products/prod-33/2.png','/images/products/prod-33/3.png','/images/products/prod-33/4.png','/images/products/prod-33/5.jpg','/images/products/prod-33/6.jpg','/images/products/prod-33/7.jpg','/images/products/prod-33/8.jpg','/images/products/prod-33/9.png','/images/products/prod-33/10.png','/images/products/prod-33/11.jpg'],
+    images: ['/images/products/prod-33/sq/1.webp','/images/products/prod-33/sq/2.webp','/images/products/prod-33/sq/3.webp','/images/products/prod-33/sq/4.webp','/images/products/prod-33/sq/5.webp','/images/products/prod-33/sq/6.webp','/images/products/prod-33/sq/7.webp','/images/products/prod-33/sq/8.webp','/images/products/prod-33/sq/9.webp','/images/products/prod-33/sq/10.webp','/images/products/prod-33/sq/11.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -237,7 +237,7 @@ export const products: Product[] = [
     name: 'Машинка за стреч фолио с резец – HouseholdCutter',
     description: 'Практичен помощник за бързо и прецизно рязане на стреч фолио, алуминиево фолио и хартия за печене. Вграден плъзгащ резец, компактен дизайн, безопасно скрито острие. Лесна употреба с едно движение. Размер 37×6.5 см, подходяща за ролки до 30 см ширина.',
     price: 14.90,
-    images: ['/images/products/prod-35/new-thumb.png','/images/products/prod-35/1.jpg','/images/products/prod-35/2.png','/images/products/prod-35/3.jpg','/images/products/prod-35/4.jpg','/images/products/prod-35/5.jpg','/images/products/prod-35/6.jpg','/images/products/prod-35/7.jpg','/images/products/prod-35/8.jpg'],
+    images: ['/images/products/prod-35/sq/new-thumb.webp','/images/products/prod-35/sq/1.webp','/images/products/prod-35/sq/2.webp','/images/products/prod-35/sq/3.webp','/images/products/prod-35/sq/4.webp','/images/products/prod-35/sq/5.webp','/images/products/prod-35/sq/6.webp','/images/products/prod-35/sq/7.webp','/images/products/prod-35/sq/8.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -245,7 +245,7 @@ export const products: Product[] = [
     name: 'Преносим мини вентилатор SULVGO с LCD дисплей',
     description: 'Компактен вентилатор с въртене на 360° и 3 степени на охлаждане. LCD дисплей за лесен контрол, вградена LED светлина, тих режим. Презарежда се с Type-C за около 66 минути, работи ~5 часа. За работа, спорт, пътуване и ежедневна употреба.',
     price: 19.90,
-    images: ['/images/products/prod-36/new-thumb.jpg','/images/products/prod-36/1.jpg','/images/products/prod-36/2.jpg','/images/products/prod-36/3.jpg','/images/products/prod-36/4.jpg','/images/products/prod-36/5.jpg','/images/products/prod-36/6.jpg','/images/products/prod-36/7.jpg','/images/products/prod-36/8.jpg','/images/products/prod-36/9.jpg','/images/products/prod-36/10.jpg'],
+    images: ['/images/products/prod-36/sq/new-thumb.webp','/images/products/prod-36/sq/1.webp','/images/products/prod-36/sq/2.webp','/images/products/prod-36/sq/3.webp','/images/products/prod-36/sq/4.webp','/images/products/prod-36/sq/5.webp','/images/products/prod-36/sq/6.webp','/images/products/prod-36/sq/7.webp','/images/products/prod-36/sq/8.webp','/images/products/prod-36/sq/9.webp','/images/products/prod-36/sq/10.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -254,7 +254,7 @@ export const products: Product[] = [
     description: 'Интелигентен адаптер, който автоматично прекъсва зареждането при 100% батерия. Предпазва от презареждане и излишно натоварване на устройството. Поддържа бързо зареждане. Съвместим със смартфони, таблети, слушалки и всички устройства с Type-C порт.',
     price: 16.90,
     tiers: [16.90, 15.90, 14.90],
-    images: ['/images/products/prod-37/new-thumb.png','/images/products/prod-37/0.jpg','/images/products/prod-37/1.jpg','/images/products/prod-37/2.jpg','/images/products/prod-37/3.jpg','/images/products/prod-37/4.jpg','/images/products/prod-37/5.jpg','/images/products/prod-37/6.jpg','/images/products/prod-37/7.png','/images/products/prod-37/8.jpeg','/images/products/prod-37/9.jpg','/images/products/prod-37/10.jpg','/images/products/prod-37/11.jpg'],
+    images: ['/images/products/prod-37/sq/new-thumb.webp','/images/products/prod-37/sq/0.webp','/images/products/prod-37/sq/1.webp','/images/products/prod-37/sq/2.webp','/images/products/prod-37/sq/3.webp','/images/products/prod-37/sq/4.webp','/images/products/prod-37/sq/5.webp','/images/products/prod-37/sq/6.webp','/images/products/prod-37/sq/7.webp','/images/products/prod-37/sq/8.webp','/images/products/prod-37/sq/9.webp','/images/products/prod-37/sq/10.webp','/images/products/prod-37/sq/11.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -262,7 +262,7 @@ export const products: Product[] = [
     name: 'Самозалепваща RGB LED лента (5 м) с дистанционно',
     description: 'Добави цветна атмосфера към всяко помещение. 5 м самозалепваща лента, дистанционно управление с 24 бутона, 6 режима на осветяване. Ниска консумация, живот над 50 000 часа. Комплектът включва лента, контролер, дистанционно и адаптер 12V. За дома, офиса и гейминг пространства.',
     price: 12.90,
-    images: ['/images/products/prod-38/1.jpeg','/images/products/prod-38/2.jpeg','/images/products/prod-38/3.jpeg','/images/products/prod-38/4.jpeg','/images/products/prod-38/5.jpeg','/images/products/prod-38/6.jpeg','/images/products/prod-38/7.jpg','/images/products/prod-38/8.jpeg','/images/products/prod-38/9.jpeg','/images/products/prod-38/10.jpeg'],
+    images: ['/images/products/prod-38/sq/1.webp','/images/products/prod-38/sq/2.webp','/images/products/prod-38/sq/3.webp','/images/products/prod-38/sq/4.webp','/images/products/prod-38/sq/5.webp','/images/products/prod-38/sq/6.webp','/images/products/prod-38/sq/7.webp','/images/products/prod-38/sq/8.webp','/images/products/prod-38/sq/9.webp','/images/products/prod-38/sq/10.webp'],
     category: 'Осветление', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -270,7 +270,7 @@ export const products: Product[] = [
     name: 'Професионално кухненско ренде 9 в 1',
     description: 'Многофункционален кухненски помощник с 9 функции в един уред. Рязане на филийки, жулиени, кубчета и сламки, регулируема дебелина. Вграден контейнер за събиране на продуктите, компактен и сгъваем дизайн. Спестява време и бъркотия в кухнята.',
     price: 34.90,
-    images: ['/images/products/prod-39/1.png','/images/products/prod-39/2.png','/images/products/prod-39/2.jpg','/images/products/prod-39/3.jpg','/images/products/prod-39/4.jpg','/images/products/prod-39/5.jpg','/images/products/prod-39/6.jpg','/images/products/prod-39/7.jpg','/images/products/prod-39/8.jpg','/images/products/prod-39/9.jpg','/images/products/prod-39/10.jpg','/images/products/prod-39/15.jpg'],
+    images: ['/images/products/prod-39/sq/1.webp','/images/products/prod-39/sq/2.webp','/images/products/prod-39/sq/2.webp','/images/products/prod-39/sq/3.webp','/images/products/prod-39/sq/4.webp','/images/products/prod-39/sq/5.webp','/images/products/prod-39/sq/6.webp','/images/products/prod-39/sq/7.webp','/images/products/prod-39/sq/8.webp','/images/products/prod-39/sq/9.webp','/images/products/prod-39/sq/10.webp','/images/products/prod-39/sq/15.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -278,7 +278,7 @@ export const products: Product[] = [
     name: 'PVC стикер за дискретност на прозорци (60×200 см)',
     description: 'Практично матирано фолио за повече поверителност без да затъмнява помещението. Самозалепващ монтаж, UV защита, модерен декоративен ефект. Лесно почистване. За прозорци, стъклени врати, витрини, бани и офиси. Размер 60×200 см, материал PVC.',
     price: 14.90,
-    images: ['/images/products/prod-40/1.jpg','/images/products/prod-40/2.jpg','/images/products/prod-40/3.jpg','/images/products/prod-40/4.jpg','/images/products/prod-40/5.jpg','/images/products/prod-40/6.jpg','/images/products/prod-40/7.jpg','/images/products/prod-40/8.jpg'],
+    images: ['/images/products/prod-40/sq/1.webp','/images/products/prod-40/sq/2.webp','/images/products/prod-40/sq/3.webp','/images/products/prod-40/sq/4.webp','/images/products/prod-40/sq/5.webp','/images/products/prod-40/sq/6.webp','/images/products/prod-40/sq/7.webp','/images/products/prod-40/sq/8.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -286,7 +286,7 @@ export const products: Product[] = [
     name: 'Хидроизолиращо покритие AquaCoatz™ (1 кг)',
     description: 'Еластично водоустойчиво покритие против течове и влага. Устойчиво на UV лъчи и температури от -40°C до +80°C. Силно сцепление към метал, бетон и асфалт. Лесно нанасяне с четка, валяк или пръскачка.',
     price: 24.90,
-    images: ['/images/products/prod-41/1.jpg','/images/products/prod-41/2.jpg','/images/products/prod-41/3.jpg','/images/products/prod-41/4.jpg','/images/products/prod-41/5.jpg','/images/products/prod-41/6.jpg'],
+    images: ['/images/products/prod-41/sq/1.webp','/images/products/prod-41/sq/2.webp','/images/products/prod-41/sq/3.webp','/images/products/prod-41/sq/4.webp','/images/products/prod-41/sq/5.webp','/images/products/prod-41/sq/6.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -294,7 +294,7 @@ export const products: Product[] = [
     name: 'Препарат за почистване на хладилници DR.BECKMANN (250 мл)',
     description: 'Хигиенично почистване на хладилници, микровълнови и килери с биоалкохол. Абсорбира неприятни миризми и премахва лека слана. Действа при ниски температури, без мирис. Немско качество.',
     price: 9.90,
-    images: ['/images/products/prod-42/1.jpg','/images/products/prod-42/2.jpg','/images/products/prod-42/3.jpg','/images/products/prod-42/4.jpg'],
+    images: ['/images/products/prod-42/sq/1.webp','/images/products/prod-42/sq/2.webp','/images/products/prod-42/sq/3.webp','/images/products/prod-42/sq/4.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -303,7 +303,7 @@ export const products: Product[] = [
     description: 'Декоративни огледални плочки с висока отражателна способност. Самозалепващ монтаж без пробиване и инструменти. По-леки и устойчиви на счупване от стъклени огледала. За стени, врати, шкафове и DIY проекти.',
     price: 19.90,
     tiers: [19.90, 16.90, 14.90],
-    images: ['/images/products/prod-43/1.jpg','/images/products/prod-43/2.jpg','/images/products/prod-43/3.jpg','/images/products/prod-43/4.jpg','/images/products/prod-43/5.jpg','/images/products/prod-43/6.jpg','/images/products/prod-43/7.jpg','/images/products/prod-43/8.jpg','/images/products/prod-43/9.jpg','/images/products/prod-43/10.jpg','/images/products/prod-43/11.jpg','/images/products/prod-43/12.jpg','/images/products/prod-43/13.jpg'],
+    images: ['/images/products/prod-43/sq/1.webp','/images/products/prod-43/sq/2.webp','/images/products/prod-43/sq/3.webp','/images/products/prod-43/sq/4.webp','/images/products/prod-43/sq/5.webp','/images/products/prod-43/sq/6.webp','/images/products/prod-43/sq/7.webp','/images/products/prod-43/sq/8.webp','/images/products/prod-43/sq/9.webp','/images/products/prod-43/sq/10.webp','/images/products/prod-43/sq/11.webp','/images/products/prod-43/sq/12.webp','/images/products/prod-43/sq/13.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -312,7 +312,7 @@ export const products: Product[] = [
     description: 'Безжично акумулаторно осветление с автоматично включване при движение до 3 м. Регулируема цветова температура 3000K–6500K, 3 режима (ON/OFF/AUTO). USB Type-C зареждане. За кухня, гардероб, антре и гараж.',
     price: 12.90,
     variants: [{ label: '20 см', price: 12.90 }, { label: '30 см', price: 16.90 }, { label: '60 см', price: 24.90 }],
-    images: ['/images/products/prod-44/1.jpg','/images/products/prod-44/2.jpg','/images/products/prod-44/3.jpg','/images/products/prod-44/4.jpg','/images/products/prod-44/5.jpg','/images/products/prod-44/6.jpg','/images/products/prod-44/7.jpg','/images/products/prod-44/8.jpg','/images/products/prod-44/9.jpg','/images/products/prod-44/10.jpg','/images/products/prod-44/11.jpg','/images/products/prod-44/12.jpg','/images/products/prod-44/13.jpg','/images/products/prod-44/14.jpg','/images/products/prod-44/15.jpg','/images/products/prod-44/16.jpg','/images/products/prod-44/17.jpg','/images/products/prod-44/18.jpg','/images/products/prod-44/19.jpg'],
+    images: ['/images/products/prod-44/sq/1.webp','/images/products/prod-44/sq/2.webp','/images/products/prod-44/sq/3.webp','/images/products/prod-44/sq/4.webp','/images/products/prod-44/sq/5.webp','/images/products/prod-44/sq/6.webp','/images/products/prod-44/sq/7.webp','/images/products/prod-44/sq/8.webp','/images/products/prod-44/sq/9.webp','/images/products/prod-44/sq/10.webp','/images/products/prod-44/sq/11.webp','/images/products/prod-44/sq/12.webp','/images/products/prod-44/sq/13.webp','/images/products/prod-44/sq/14.webp','/images/products/prod-44/sq/15.webp','/images/products/prod-44/sq/16.webp','/images/products/prod-44/sq/17.webp','/images/products/prod-44/sq/18.webp','/images/products/prod-44/sq/19.webp'],
     category: 'Осветление', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -321,7 +321,7 @@ export const products: Product[] = [
     description: 'Мощно почистване на плочки, фуги, мивки и джанти само с вода. До 300 оборота в минута, телескопична дръжка до 105 см. Акумулаторно захранване, водоустойчив превключвател. 9 приставки за различни повърхности.',
     price: 23.90,
     tiers: [23.90, 22.90, 19.90],
-    images: ['/images/products/prod-45/1.jpg','/images/products/prod-45/2.jpg','/images/products/prod-45/3.jpg','/images/products/prod-45/4.jpg','/images/products/prod-45/5.jpg','/images/products/prod-45/6.jpg','/images/products/prod-45/7.jpg','/images/products/prod-45/8.jpg','/images/products/prod-45/9.jpg','/images/products/prod-45/10.jpg','/images/products/prod-45/11.jpg','/images/products/prod-45/12.jpg','/images/products/prod-45/13.jpg','/images/products/prod-45/14.png'],
+    images: ['/images/products/prod-45/sq/1.webp','/images/products/prod-45/sq/2.webp','/images/products/prod-45/sq/3.webp','/images/products/prod-45/sq/4.webp','/images/products/prod-45/sq/5.webp','/images/products/prod-45/sq/6.webp','/images/products/prod-45/sq/7.webp','/images/products/prod-45/sq/8.webp','/images/products/prod-45/sq/9.webp','/images/products/prod-45/sq/10.webp','/images/products/prod-45/sq/11.webp','/images/products/prod-45/sq/12.webp','/images/products/prod-45/sq/13.webp','/images/products/prod-45/sq/14.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -329,7 +329,7 @@ export const products: Product[] = [
     name: 'Книга-сейф с ключ',
     description: 'Дискретно метално отделение за пари, бижута и документи, скрито в реалистична книга. Заключване с ключ, компактен размер за библиотека или рафт. Комбинация от метал и картон за здравина.',
     price: 14.90,
-    images: ['/images/products/prod-46/1.jpg','/images/products/prod-46/2.jpg','/images/products/prod-46/3.jpg','/images/products/prod-46/4.jpg','/images/products/prod-46/5.jpg','/images/products/prod-46/6.jpg','/images/products/prod-46/7.jpg','/images/products/prod-46/8.jpg','/images/products/prod-46/9.jpg','/images/products/prod-46/10.jpg','/images/products/prod-46/11.jpg','/images/products/prod-46/12.jpg','/images/products/prod-46/13.jpg'],
+    images: ['/images/products/prod-46/sq/1.webp','/images/products/prod-46/sq/2.webp','/images/products/prod-46/sq/3.webp','/images/products/prod-46/sq/4.webp','/images/products/prod-46/sq/5.webp','/images/products/prod-46/sq/6.webp','/images/products/prod-46/sq/7.webp','/images/products/prod-46/sq/8.webp','/images/products/prod-46/sq/9.webp','/images/products/prod-46/sq/10.webp','/images/products/prod-46/sq/11.webp','/images/products/prod-46/sq/12.webp','/images/products/prod-46/sq/13.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -337,7 +337,7 @@ export const products: Product[] = [
     name: 'Сушилник за съдове от неръждаема стомана (двуетажен)',
     description: 'Модулна организация за чинии, чаши и прибори върху кухненския плот. Неръждаема стомана, устойчива на ръжда и лющене. Стабилна основа, лесно сглобяване без инструменти. Модерен черен дизайн.',
     price: 19.90,
-    images: ['/images/products/prod-47/1.jpg','/images/products/prod-47/2.jpg','/images/products/prod-47/3.jpg','/images/products/prod-47/4.jpg','/images/products/prod-47/5.jpg','/images/products/prod-47/6.jpg','/images/products/prod-47/7.jpg','/images/products/prod-47/8.jpg'],
+    images: ['/images/products/prod-47/sq/1.webp','/images/products/prod-47/sq/2.webp','/images/products/prod-47/sq/3.webp','/images/products/prod-47/sq/4.webp','/images/products/prod-47/sq/5.webp','/images/products/prod-47/sq/6.webp','/images/products/prod-47/sq/7.webp','/images/products/prod-47/sq/8.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -345,7 +345,7 @@ export const products: Product[] = [
     name: 'Уплътнителни подложки за процеп на автомобилни седалки (2 бр.)',
     description: 'Запълва пролуката между седалката и централната конзола, за да не изпадат телефон, ключове и монети. Ограничава натрупването на трохи и прах. Полиуретан, за водача и пътника. 45×8×7,5 см.',
     price: 9.90,
-    images: ['/images/products/prod-48/new-promo.jpg','/images/products/prod-48/1.jpg','/images/products/prod-48/2.jpg','/images/products/prod-48/3.jpg','/images/products/prod-48/4.jpg','/images/products/prod-48/5.jpg','/images/products/prod-48/6.jpg','/images/products/prod-48/7.jpg','/images/products/prod-48/8.jpg','/images/products/prod-48/9.png','/images/products/prod-48/10.png','/images/products/prod-48/11.jpg','/images/products/prod-48/12.jpg'],
+    images: ['/images/products/prod-48/sq/new-promo.webp','/images/products/prod-48/sq/1.webp','/images/products/prod-48/sq/2.webp','/images/products/prod-48/sq/3.webp','/images/products/prod-48/sq/4.webp','/images/products/prod-48/sq/5.webp','/images/products/prod-48/sq/6.webp','/images/products/prod-48/sq/7.webp','/images/products/prod-48/sq/8.webp','/images/products/prod-48/sq/9.webp','/images/products/prod-48/sq/10.webp','/images/products/prod-48/sq/11.webp','/images/products/prod-48/sq/12.webp'],
     category: 'Автомобили', inStock: true, minOrder: 1, unit: 'компл.',
   },
   {
@@ -354,7 +354,7 @@ export const products: Product[] = [
     description: 'Гъвкаво водоустойчиво тиксо за закрепване без пробиване на стени. Измива се с вода и се използва многократно. Реже се на отделни лепенки според нуждите. За картини, огледала, закачалки и аксесоари.',
     price: 6.90,
     variants: [{ label: '3 м', price: 6.90 }, { label: '5 м', price: 9.90 }],
-    images: ['/images/products/prod-49/1.jpg','/images/products/prod-49/2.jpg','/images/products/prod-49/3.jpg','/images/products/prod-49/4.jpg','/images/products/prod-49/5.jpg','/images/products/prod-49/6.jpg','/images/products/prod-49/7.jpg','/images/products/prod-49/8.jpg','/images/products/prod-49/9.png','/images/products/prod-49/10.jpg','/images/products/prod-49/11.jpg','/images/products/prod-49/12.jpg','/images/products/prod-49/13.jpg','/images/products/prod-49/14.jpg','/images/products/prod-49/15.jpg','/images/products/prod-49/16.jpg'],
+    images: ['/images/products/prod-49/sq/1.webp','/images/products/prod-49/sq/2.webp','/images/products/prod-49/sq/3.webp','/images/products/prod-49/sq/4.webp','/images/products/prod-49/sq/5.webp','/images/products/prod-49/sq/6.webp','/images/products/prod-49/sq/7.webp','/images/products/prod-49/sq/8.webp','/images/products/prod-49/sq/9.webp','/images/products/prod-49/sq/10.webp','/images/products/prod-49/sq/11.webp','/images/products/prod-49/sq/12.webp','/images/products/prod-49/sq/13.webp','/images/products/prod-49/sq/14.webp','/images/products/prod-49/sq/15.webp','/images/products/prod-49/sq/16.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -363,7 +363,7 @@ export const products: Product[] = [
     description: 'Гъвкав метален накрайник с 2 режима на струята и въртене на 360°. Филтриращ елемент, ограничава пръските около мивката. Резба M22/M24×1, включва уплътнители за монтаж. За кухня и баня.',
     price: 16.90,
     tiers: [16.90, 15.90, 14.90],
-    images: ['/images/products/prod-50/1.jpg','/images/products/prod-50/2.jpg','/images/products/prod-50/3.jpg','/images/products/prod-50/4.png','/images/products/prod-50/5.jpg','/images/products/prod-50/6.jpg','/images/products/prod-50/7.jpg','/images/products/prod-50/8.jpg','/images/products/prod-50/9.jpg','/images/products/prod-50/10.jpg','/images/products/prod-50/11.jpg','/images/products/prod-50/12.jpg'],
+    images: ['/images/products/prod-50/sq/1.webp','/images/products/prod-50/sq/2.webp','/images/products/prod-50/sq/3.webp','/images/products/prod-50/sq/4.webp','/images/products/prod-50/sq/5.webp','/images/products/prod-50/sq/6.webp','/images/products/prod-50/sq/7.webp','/images/products/prod-50/sq/8.webp','/images/products/prod-50/sq/9.webp','/images/products/prod-50/sq/10.webp','/images/products/prod-50/sq/11.webp','/images/products/prod-50/sq/12.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -371,7 +371,7 @@ export const products: Product[] = [
     name: 'Ръчна преса за пържени картофки',
     description: 'Нарязва картофи, моркови и ябълки на равномерни парчета с едно натискане. Компактна конструкция от пластмаса и неръждаема стомана. Спестява време при подготовка на храна. Лесна за съхранение.',
     price: 9.90,
-    images: ['/images/products/prod-51/1.jpg','/images/products/prod-51/2.jpg','/images/products/prod-51/3.jpg','/images/products/prod-51/4.png','/images/products/prod-51/5.jpg','/images/products/prod-51/6.jpg','/images/products/prod-51/7.jpg','/images/products/prod-51/8.jpg'],
+    images: ['/images/products/prod-51/sq/1.webp','/images/products/prod-51/sq/2.webp','/images/products/prod-51/sq/3.webp','/images/products/prod-51/sq/4.webp','/images/products/prod-51/sq/5.webp','/images/products/prod-51/sq/6.webp','/images/products/prod-51/sq/7.webp','/images/products/prod-51/sq/8.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -379,7 +379,7 @@ export const products: Product[] = [
     name: 'Сгъваема дъска за рязане 3 в 1 (дъска, леген и гевгир)',
     description: 'Съчетава дъска за рязане, леген за измиване и отцеждане в един компактен продукт. Сгъва се до 3 см за лесно съхранение. Anti-slip основа, устойчива на BPA, подходяща за съдомиялна машина.',
     price: 9.90,
-    images: ['/images/products/prod-52/1.jpg','/images/products/prod-52/2.jpg','/images/products/prod-52/3.jpg','/images/products/prod-52/4.jpg','/images/products/prod-52/5.jpg','/images/products/prod-52/6.jpg','/images/products/prod-52/7.jpg','/images/products/prod-52/8.jpg','/images/products/prod-52/9.jpg','/images/products/prod-52/10.jpg'],
+    images: ['/images/products/prod-52/sq/1.webp','/images/products/prod-52/sq/2.webp','/images/products/prod-52/sq/3.webp','/images/products/prod-52/sq/4.webp','/images/products/prod-52/sq/5.webp','/images/products/prod-52/sq/6.webp','/images/products/prod-52/sq/7.webp','/images/products/prod-52/sq/8.webp','/images/products/prod-52/sq/9.webp','/images/products/prod-52/sq/10.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -387,7 +387,7 @@ export const products: Product[] = [
     name: 'Луксозна душ система 4 в 1 с цифров температурен дисплей',
     description: 'Дъждовен душ, ръчен душ, чучур за вана и биде функция в една колона. Цифров дисплей за температурата без нужда от захранване. Месинг, мед и PVC с антикорозионно покритие. Регулируема височина.',
     price: 59.90,
-    images: ['/images/products/prod-53/1.jpg','/images/products/prod-53/2.jpg','/images/products/prod-53/3.jpg','/images/products/prod-53/4.jpg','/images/products/prod-53/5.jpg','/images/products/prod-53/6.jpg','/images/products/prod-53/7.jpg','/images/products/prod-53/8.jpg','/images/products/prod-53/9.jpg','/images/products/prod-53/10.jpg','/images/products/prod-53/11.jpg','/images/products/prod-53/12.jpg','/images/products/prod-53/13.jpg','/images/products/prod-53/14.jpg','/images/products/prod-53/15.jpg','/images/products/prod-53/16.jpg'],
+    images: ['/images/products/prod-53/sq/1.webp','/images/products/prod-53/sq/2.webp','/images/products/prod-53/sq/3.webp','/images/products/prod-53/sq/4.webp','/images/products/prod-53/sq/5.webp','/images/products/prod-53/sq/6.webp','/images/products/prod-53/sq/7.webp','/images/products/prod-53/sq/8.webp','/images/products/prod-53/sq/9.webp','/images/products/prod-53/sq/10.webp','/images/products/prod-53/sq/11.webp','/images/products/prod-53/sq/12.webp','/images/products/prod-53/sq/13.webp','/images/products/prod-53/sq/14.webp','/images/products/prod-53/sq/15.webp','/images/products/prod-53/sq/16.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -395,7 +395,7 @@ export const products: Product[] = [
     name: 'Премиум луксозна душ система 4 в 1 с термостат и LED дисплей',
     description: 'Термостатичен контрол на температурата с предварително зададена защита от 38°C и LED дисплей, захранван от водния поток. Голяма душ глава 300×200 мм с въртене на 360°, ръчен душ с 3 режима и биде функция. Месинг и неръждаема стомана.',
     price: 79.90,
-    images: ['/images/products/prod-54/1.jpg','/images/products/prod-54/2.jpg','/images/products/prod-54/3.jpg','/images/products/prod-54/4.jpg','/images/products/prod-54/5.jpg','/images/products/prod-54/6.jpg','/images/products/prod-54/7.jpg','/images/products/prod-54/8.jpg','/images/products/prod-54/9.jpg','/images/products/prod-54/10.jpg','/images/products/prod-54/11.jpg','/images/products/prod-54/12.jpg','/images/products/prod-54/13.jpg'],
+    images: ['/images/products/prod-54/sq/1.webp','/images/products/prod-54/sq/2.webp','/images/products/prod-54/sq/3.webp','/images/products/prod-54/sq/4.webp','/images/products/prod-54/sq/5.webp','/images/products/prod-54/sq/6.webp','/images/products/prod-54/sq/7.webp','/images/products/prod-54/sq/8.webp','/images/products/prod-54/sq/9.webp','/images/products/prod-54/sq/10.webp','/images/products/prod-54/sq/11.webp','/images/products/prod-54/sq/12.webp','/images/products/prod-54/sq/13.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -404,7 +404,7 @@ export const products: Product[] = [
     description: 'Надеждна защита от влага и течове около мивката, ваната, душ кабината или тоалетната. Самозалепваща се, водонепропусклива и устойчива на почистващи препарати. Не съдържа PVC. Дължина 3,25 м, ширина 3 см.',
     price: 12.90,
     tiers: [12.90, 11.90, 9.90],
-    images: ['/images/products/prod-55/1.png','/images/products/prod-55/2.jpg','/images/products/prod-55/3.jpg','/images/products/prod-55/4.jpg','/images/products/prod-55/5.jpg','/images/products/prod-55/6.jpg','/images/products/prod-55/7.jpg','/images/products/prod-55/8.jpg','/images/products/prod-55/9.jpg'],
+    images: ['/images/products/prod-55/sq/1.webp','/images/products/prod-55/sq/2.webp','/images/products/prod-55/sq/3.webp','/images/products/prod-55/sq/4.webp','/images/products/prod-55/sq/5.webp','/images/products/prod-55/sq/6.webp','/images/products/prod-55/sq/7.webp','/images/products/prod-55/sq/8.webp','/images/products/prod-55/sq/9.webp'],
     category: 'Баня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -413,7 +413,7 @@ export const products: Product[] = [
     description: 'Компактна резервна батерия за телефона – винаги под ръка при пътуване, работа или разходка. Капацитет 5000 mAh, презареждаема литиева батерия, зареждане чрез USB Type-C. Лесно се носи в джоб, чанта или раница.',
     price: 19.90,
     tiers: [19.90, 16.90, 14.99],
-    images: ['/images/products/prod-56/1.png','/images/products/prod-56/2.jpg','/images/products/prod-56/3.jpg','/images/products/prod-56/4.jpg','/images/products/prod-56/5.jpg','/images/products/prod-56/6.jpg','/images/products/prod-56/7.jpg','/images/products/prod-56/8.jpg','/images/products/prod-56/9.jpg','/images/products/prod-56/10.jpg','/images/products/prod-56/11.jpg','/images/products/prod-56/12.jpg','/images/products/prod-56/13.jpg'],
+    images: ['/images/products/prod-56/sq/1.webp','/images/products/prod-56/sq/2.webp','/images/products/prod-56/sq/3.webp','/images/products/prod-56/sq/4.webp','/images/products/prod-56/sq/5.webp','/images/products/prod-56/sq/6.webp','/images/products/prod-56/sq/7.webp','/images/products/prod-56/sq/8.webp','/images/products/prod-56/sq/9.webp','/images/products/prod-56/sq/10.webp','/images/products/prod-56/sq/11.webp','/images/products/prod-56/sq/12.webp','/images/products/prod-56/sq/13.webp'],
     category: 'Инструменти', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -421,7 +421,7 @@ export const products: Product[] = [
     name: 'Комплект за профилактика на пералня (2 бр.)',
     description: 'Забравете за разлятата вода при почистване на филтъра на пералнята. Тавите се поставят под отвора на филтъра и събират остатъчната вода, като предпазват пода. Здрава водоустойчива пластмаса, за перални с предно зареждане. Комплект: 2 броя.',
     price: 12.90,
-    images: ['/images/products/prod-57/1.png','/images/products/prod-57/2.jpg','/images/products/prod-57/3.jpg','/images/products/prod-57/4.jpg','/images/products/prod-57/5.png','/images/products/prod-57/6.jpg','/images/products/prod-57/7.png','/images/products/prod-57/8.jpg'],
+    images: ['/images/products/prod-57/sq/1.webp','/images/products/prod-57/sq/2.webp','/images/products/prod-57/sq/3.webp','/images/products/prod-57/sq/4.webp','/images/products/prod-57/sq/5.webp','/images/products/prod-57/sq/6.webp','/images/products/prod-57/sq/7.webp','/images/products/prod-57/sq/8.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -429,7 +429,7 @@ export const products: Product[] = [
     name: 'Проектор нощна лампа Астронавт с дистанционно',
     description: 'Превърнете всяка стая във вълшебна галактика. LED + лазерни ефекти на звездно небе, въртяща се на 360° магнитна глава, дистанционно до 5 м и вграден таймер. USB захранване. Идеален подарък за деца и възрастни.',
     price: 14.99,
-    images: ['/images/products/prod-58/1.png','/images/products/prod-58/2.jpg','/images/products/prod-58/3.png','/images/products/prod-58/4.png','/images/products/prod-58/5.png','/images/products/prod-58/6.png','/images/products/prod-58/7.png','/images/products/prod-58/8.jpg','/images/products/prod-58/9.png','/images/products/prod-58/10.png'],
+    images: ['/images/products/prod-58/sq/1.webp','/images/products/prod-58/sq/2.webp','/images/products/prod-58/sq/3.webp','/images/products/prod-58/sq/4.webp','/images/products/prod-58/sq/5.webp','/images/products/prod-58/sq/6.webp','/images/products/prod-58/sq/7.webp','/images/products/prod-58/sq/8.webp','/images/products/prod-58/sq/9.webp','/images/products/prod-58/sq/10.webp'],
     category: 'Осветление', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -438,7 +438,7 @@ export const products: Product[] = [
     description: 'Окачва се на височината на плота – без навеждане до пода. Закача се на врата на шкаф за по-малко от минута, без винтове и пробиване. Капак, който задържа миризмите. Подходящо за кухня, баня, офис или кемпер.',
     price: 12.90,
     tiers: [12.90, 11.90, 9.90],
-    images: ['/images/products/prod-59/1.png','/images/products/prod-59/2.jpg','/images/products/prod-59/3.jpg','/images/products/prod-59/4.jpg','/images/products/prod-59/5.jpg','/images/products/prod-59/6.jpg','/images/products/prod-59/7.jpg','/images/products/prod-59/8.jpg'],
+    images: ['/images/products/prod-59/sq/1.webp','/images/products/prod-59/sq/2.webp','/images/products/prod-59/sq/3.webp','/images/products/prod-59/sq/4.webp','/images/products/prod-59/sq/5.webp','/images/products/prod-59/sq/6.webp','/images/products/prod-59/sq/7.webp','/images/products/prod-59/sq/8.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
   {
@@ -447,7 +447,7 @@ export const products: Product[] = [
     description: 'Отваряйте стегнати капачки бързо и без усилие. 4 в 1 функция за различни размери капачки, гумирани елементи за по-добър захват. Компактна и лесна за съхранение. Размери 22,5 × 10 см.',
     price: 6.90,
     tiers: [6.90, 5.90, 4.90],
-    images: ['/images/products/prod-60/1.png','/images/products/prod-60/2.jpg','/images/products/prod-60/3.png','/images/products/prod-60/4.jpg','/images/products/prod-60/5.png','/images/products/prod-60/6.png','/images/products/prod-60/7.png'],
+    images: ['/images/products/prod-60/sq/1.webp','/images/products/prod-60/sq/2.webp','/images/products/prod-60/sq/3.webp','/images/products/prod-60/sq/4.webp','/images/products/prod-60/sq/5.webp','/images/products/prod-60/sq/6.webp','/images/products/prod-60/sq/7.webp'],
     category: 'Дом & Кухня', inStock: true, minOrder: 1, unit: 'бр.',
   },
 ]
